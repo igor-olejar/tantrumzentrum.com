@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Information about Tantrum Zentrum, a dance post punk band from London, United Kingdom" />
+<title>Tantrum Zentrum - Darkly Danceable Post Punk from London, UK</title>
+
+<style>
+/* ------------------------------------- */
+/*   VARIABLES (BAUHAUS BRUTALIST PALETTE) */
+/* ------------------------------------- */
+
+:root {
+    --bg: #ffffff;
+    --fg: #000000;
+    --accent: #bf1522;
+    --font: Helvetica, Arial, sans-serif;
+}
+
+/* ------------------------------------- */
+/*   BASE STYLE                          */
+/* ------------------------------------- */
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font);
+    line-height: 1.4;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* ------------------------------------- */
+/*   GRID + STRUCTURE                    */
+/* ------------------------------------- */
+
+.container {
+    width: 90%;
+    margin: auto;
+    padding: 3rem 0;
+}
+
+.section {
+    border-bottom: 2px solid var(--fg);
+    padding-bottom: 3rem;
+}
+
+/* ------------------------------------- */
+/*   TYPOGRAPHY                          */
+/* ------------------------------------- */
+
+h1, h2, h3 {
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+    margin: 0 0 .7rem 0;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 8vw, 6rem);
+    border-bottom: 4px solid var(--fg);
+    display: inline-block;
+    padding-bottom: .3rem;
+}
+
+h2 {
+    font-size: 2rem;
+    border-left: 10px solid var(--accent);
+    padding-left: 1rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin-top: 2rem;
+}
+
+p, li {
+    font-size: 1rem;
+    margin-bottom: .8rem;
+}
+
+ul {
+    padding-left: 1.5rem;
+}
+
+a, a.hover { color: black;}
+
+/* ------------------------------------- */
+/*   BUTTONS                             */
+/* ------------------------------------- */
+
+.btn {
+    padding: .9rem 1.4rem;
+    border: 2px solid var(--fg);
+    text-decoration: none;
+    color: var(--fg);
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline-block;
+    transition: .15s;
+}
+
+.btn:hover {
+    background: var(--accent);
+    color: var(--bg);
+    border-color: var(--accent);
+    cursor: pointer;
+}
+
+.cta-buttons {
+    margin-top: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+/* ------------------------------------- */
+/*   MEDIA + IMAGES                      */
+/* ------------------------------------- */
+
+img, iframe {
+    width: 100%;
+    border: 2px solid var(--fg);
+    border-radius: 0;
+    object-fit: cover;
+}
+
+/* ------------------------------------- */
+/*   GRID LAYOUT UTILITIES               */
+/* ------------------------------------- */
+
+.grid {
+    display: grid;
+    gap: 2rem;
+}
+
+@media(min-width: 800px){
+    .grid-2 { grid-template-columns: repeat(2,1fr); }
+    .grid-3 { grid-template-columns: repeat(3,1fr); }
+}
+
+/* ------------------------------------- */
+/*   SPECIAL ELEMENTS                    */
+/* ------------------------------------- */
+
+.press-quote {
+    font-style: italic;
+    border-left: 6px solid var(--accent);
+    padding-left: 1rem;
+    margin-bottom: 2rem;
+}
+
+/* ------------------------------------- */
+/*   CENTER ALIGNMENT                    */
+/* ------------------------------------- */
+
+.center {
+    text-align: center;
+}
+
+/* ------------------------------------- */
+/*   FOOTER                              */
+/* ------------------------------------- */
+
+footer {
+    text-align: center;
+    padding: 2rem 0;
+    font-size: .9rem;
+}
+
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    margin-bottom: 2rem;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 2px solid var(--fg);
+    border-radius: 0;
+}
+
+.social-links a {
+    border: none;
+    outline: none;
+    display: inline-block;
+}
+
+.social-links a img {
+    display: block;
+    border: none;
+    outline: none;
+    width: 24px;
+    height: 24px;
+    transition: filter 0.2s;
+}
+
+.social-links a:hover img {
+    filter: invert(25%) sepia(100%) saturate(600%) hue-rotate(345deg);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===================== HERO ===================== -->
+<section class="section center">
+    <img src="epk/images/Tantrum_Zentrum_Hero_Image.webp" alt="Tantrum Zentrum" style="margin-bottom:2rem;">
+    <h1>Tantrum Zentrum</h1>
+    <p><strong>Biography</strong></p>
+    <div class="cta-buttons">
+        <a href="https://tantrumzentrum.com" class="btn">Home</a>
+        <a href="join-mailing-list.html" class="btn">Mailing List</a>
+    </div>
+</section>
+
+<!-- ===================== SOCIAL ===================== -->
+<section class="container section center">
+    <div class="social-links" style="display:flex; justify-content:center; gap:1.5rem;">
+        <a href="https://www.instagram.com/tantrumzentrum" target="_blank" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+                <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/>
+            </svg>
+        </a>
+        <a href="https://www.facebook.com/tantrumzentrum" target="_blank" aria-label="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+                <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/>
+            </svg>
+        </a>
+        <a href="https://www.twitter.com/tantrumzentrum" target="_blank" aria-label="Twitter">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-twitter" viewBox="0 0 16 16">
+                <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"/>
+            </svg>
+        </a>
+        <a href="mailto:tantrum.zentrum@gmail.com" aria-label="Email">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+                <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4Zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2Zm13 2.383-4.708 2.825L15 11.105V5.383Zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741ZM1 11.105l4.708-2.897L1 5.383v5.722Z"/>
+            </svg>
+        </a>
+    </div>
+</section>
+
+<!-- ===================== BIO CONTENT ===================== -->
+<section class="container section">
+    <h2>Tantrum Zentrum Biography</h2>
+
+    <p><strong>My Sob Story Is Sobbier Than Yours!</strong></p>
+    <p>By Vaat Dafuq (not real name)</p>
+
+    <div class="center">
+        <img src="img/Flowerboy.jpg" alt="Vaat Dafuq" title="Vaat Dafuq" style="width:40%;">
+    </div>
+
+    <p>I must admit that I hate the concept of musicians' background stories – music should speak for itself, right? Well, it seems that I'm very much wrong in thinking this. As my partner and the band's guitarist, Sabine, explained to me, a background story is like one of those explanation cards ("object labels") you see next to paintings in galleries. An artist's background can explain well their work and their creative choices, because everything you experience shapes you.</p>
+
+    <p>I guess I'm the "leader of the band" (another term I despise), the principal composer and songwriter, and here's my sob story.</p>
+
+    <p>I was born in the former Yugoslavia and lived in the part called Serbia until the civil war broke out. Being a passionate pacifist from an early age, I proudly dodged conscription as a teenager and fled to the newly formed country of Ukraine. I say proudly, because there are no good guys in civil wars. Unfortunately, due to health issues, I briefly returned to Serbia, but being disgusted by the dirty, pointless war and ultra-nationalism that decimated the thriving Yugoslavian rock music scene and the overall culture, I emigrated to Canada in 1995.</p>
+
+    <p>Initially, I just loved living in Toronto and all the anonymity of a big, multicultural city. This meant having the freedom to be who I wanted to be and to pursue what I wanted to do with my life. I got a degree in Physics and Astronomy and started working on my postgraduate degree. But, something big was missing in my existence: music! I had played in bands in the "old country" since I was 11, and, while the studies were interesting enough, I found myself getting more and more depressed because I had neither the time nor the energy to write and perform.</p>
+
+    <p>I then decided to quit my academic work and to dedicate most of my time to making music as a means of artistic and personal expression, and also as a way to connect with people on a deeper, emotional level. That's also how I met my life partner and fellow musician, Sabine. In 2006, the two of us moved to the UK, because we both felt that the cultural connection with Europe was missing from our lives. After working on many electronic, rock, funk, punk and classical music projects, we decided to start Tantrum Zentrum in 2020, first as a studio project and then as a live band in 2021.</p>
+
+    <p>There are three major themes in our music.</p>
+
+    <p>First, there's the anger and disillusionment caused by living through civil war. Although I was young at the time, I could see all the destruction, media manipulation, governments' deception, pointless nationalistic pride and loss of life. Families divided, friendships destroyed, people misplaced. Art abused and misused by the governments to further their selfish goals. For what exactly? It makes me furious to see it all happening again around the world.</p>
+
+    <p>Second, is the feeling of "otherness" and not belonging to any particular place or culture. People say that once you move from your home town or country, especially if not by choice, you never belong anywhere again. I think it's true to an extent. My parents moved a lot within Yugoslavia and then to Canada, making me feel like I don't belong anywhere really. But, that's why I love living in London: everyone is from somewhere else and we all live and work in this huge hive of humanity, managing to co-exist peacefully. I wasn't born in London, but I'm certainly a "Londoner". To paraphrase a line from Aaronovitch's <em>Rivers Of London</em> book, an immigrant lands in Heathrow for the first time ever and by the time they come to central London on the tube, they're already a Londoner.</p>
+
+    <p>Lastly, there's humour. I am so lucky to work with bandmates who have an incredibly fun, witty, dry and irreverent sense of humour. It's such an important part of who I am and we do take it with us on stage. Yes, our music is serious, sometimes even angry sounding but the humour acts as a soothing, healing balm that turns all the negativity of the past into, basically, hope.</p>
+
+    <p>But, wait! Who are these other people in the band? Do they even exist?<br>
+    Yes, they do: Sabine on the lead guitar, Val on the bass guitar and Endzeit on the rhythm guitar. Now, we're neither young nor looking like models. We're definitely not cool. However, music is in our blood, it's a life force without which everything would seem duller and hopeless. We're a group of introverted, passionates who love making noise together and sharing it with anyone who'd listen.</p>
+
+    <p>Hopefully, now that you have read my sob story, you'll <a href="join-mailing-list.html">stick around and watch us grow</a>. Or you'll run away as quickly as you can!</p>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="center">
+    <p>&copy; Tantrum Zentrum</p>
+    <div class="cta-buttons">
+        <a href="https://tantrumzentrum.com" class="btn">Home</a>
+        <a href="join-mailing-list.html" class="btn">Mailing List</a>
+    </div>
+</footer>
+
+</body>
+</html>

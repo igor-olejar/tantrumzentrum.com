@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tantrum Zentrum Electronic Press Kit</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-black">
+    <div class="container mx-auto p-6">
+        <header class="relative text-center mb-8">
+            <img src="assets/img/TZ_google_site_cover.jpg" alt="Band Logo" class="w-[1280px] h-[256px] mx-auto">
+            <p class="text-xl font-semibold mt-2">Darkly Danceable Post Punk from UK</p>
+            <p class="text-lg font-normal mt-2">Contact: <a href="mailto:tantrum.zentrum@gmail.com">tantrum.zentrum@gmail.com</a></p>
+            <p class="text-left text-base font-normal mt-4">
+                Tantrum Zentrum is a British / Canadian post-punk band from London and Birmingham. 
+                Inspired by both early 70s German rock and late 70s New York no-wave bands, they deliver sonic dissonance and poppy
+                 hooks with great energy and style - like <strong>Killing Joke</strong> but on happy pills.
+            </p>
+            <p class="text-left mt-4">
+                <a href="assets/Tantrum_Zentrum_EPK.zip" class="btn btn-primary tz bg-black text-white px-4 py-2 inline-block">Download EPK (ZIP file)</a>
+            </p>
+        </header>
+        
+        <!-- Sticky Hamburger Menu -->
+        <div class="fixed top-4 right-4 z-50">
+            <button id="menu-button" class="p-2 bg-gray-300 rounded-md">☰</button>
+            <ul id="menu" class="hidden absolute right-0 mt-2 bg-gray-200 rounded-md shadow-lg w-48">
+                <li><a href="#music" class="block px-4 py-2 hover:bg-gray-400">Music</a></li>
+                <li><a href="#videos" class="block px-4 py-2 hover:bg-gray-400">Videos</a></li>
+                <li><a href="#gallery" class="block px-4 py-2 hover:bg-gray-400">Images</a></li>
+                <li><a href="#biography" class="block px-4 py-2 hover:bg-gray-400">Biography</a></li>
+                <li><a href="#quotes" class="block px-4 py-2 hover:bg-gray-400">Quotes</a></li>
+                <li><a href="#achievements" class="block px-4 py-2 hover:bg-gray-400">Achievements</a></li>
+                <li><a href="#downloads" class="block px-4 py-2 hover:bg-gray-400">Downloads</a></li>
+                <li><a href="#shows" class="block px-4 py-2 hover:bg-gray-400">Shows</a></li>
+            </ul>
+        </div>
+        
+        <script>
+            // Toggle menu visibility
+            document.getElementById('menu-button').addEventListener('click', function(event) {
+                event.stopPropagation(); // Prevent the click from propagating to the document
+                document.getElementById('menu').classList.toggle('hidden');
+            });
+
+            // Hide menu when clicking anywhere on the page
+            document.addEventListener('click', function() {
+                document.getElementById('menu').classList.add('hidden');
+            });
+        </script>
+
+        <!-- SoundCloud Embed -->
+        <section id="music" class="mb-12 text-left">
+            <h2 class="text-2xl font-semibold mb-4">Music</h2>
+            <iframe width="100%" height="450" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/1130665078&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/tantrumzentrum" title="Tantrum Zentrum" target="_blank" style="color: #cccccc; text-decoration: none;">Tantrum Zentrum</a> · <a href="https://soundcloud.com/tantrumzentrum/sets/tantrumzentrum-prtz-schtrtz" title="Tantrum Zentrum" target="_blank" style="color: #cccccc; text-decoration: none;">Tantrum Zentrum</a></div>
+        </section>
+        
+        <!-- Video Gallery -->
+<section id="videos" class="mb-12 text-left">
+    <h2 class="text-2xl font-semibold mb-4">Videos</h2>
+    <div class="flex flex-col items-center gap-8">
+        <!-- First Video -->
+        <div class="w-[70%]">
+            <iframe 
+                class="w-full aspect-video" 
+                src="https://www.youtube.com/embed/2RCNrwKJiM8?si=GW3_I9kUHFpHPks8&autoplay=0&controls=1&fs=1" 
+                title="YouTube video player" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" 
+                referrerpolicy="strict-origin-when-cross-origin" 
+                allowfullscreen>
+            </iframe>
+        </div>
+        <!-- Second Video -->
+        <div class="w-[70%]">
+            <iframe 
+                class="w-full aspect-video" 
+                src="https://www.youtube.com/embed/8PSnBP97USA?si=QoqlVH5imyPa1f63&autoplay=0&controls=1&fs=1" 
+                title="YouTube video player" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" 
+                referrerpolicy="strict-origin-when-cross-origin" 
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</section>
+
+        <!-- Mini Gallery -->
+        <section id="gallery" class="mb-12 text-left">
+    <h2 class="text-2xl font-semibold mb-4">Images</h2>
+    <p class="text-base mb-4">(click on the image to download it from Google Drive)</p>
+    <div class="grid grid-cols-2 gap-4">
+        <!-- First Column -->
+        <div class="col-span-1">
+            <!-- Landscape Image -->
+            <a href="https://drive.google.com/file/d/1wXaCtSKsOYCL-Kv_xZNNhFAtIIjzeKiB/view?usp=share_link" target="_blank">
+                <img src="assets/img/Tantrum_Zentrum_Colour_Landscape_small.jpg" alt="Tantrum Zentrum Official Landscape Colour Photo" class="w-full shadow-lg">
+            </a>
+            <!-- Portrait Images Side by Side -->
+            <div class="flex gap-4 mt-4">
+                <a href="https://drive.google.com/file/d/1I-ximTx3wxKYoBntEEciuVlgcAT5s6r7/view?usp=sharing" target="_blank">
+                    <img src="assets/img/Tantrum_Zentrum_Portrait_Colour_small.jpg" alt="Tantrum Zentrum Official Portrait Colour Photo" class="h-auto object-cover shadow-lg">
+                </a>
+                <a href="https://drive.google.com/file/d/1VFePnonDnhgp-2Xx8garKoq8GGV78ObB/view?usp=sharing" target="_blank">
+                    <img src="assets/img/Tantrum_Zentrum_Portrait_BW_small.jpg" alt="Tantrum Zentrum Official Portrait Black And White Photo" class="h-auto object-cover shadow-lg">
+                </a>
+            </div>
+        </div>
+        <!-- Second Column -->
+        <div class="col-span-1">
+            <!-- Landscape Image -->
+            <a href="https://drive.google.com/file/d/17s892jrX25dtCWWpIn_u2ket5H8KH-1S/view?usp=share_link" target="_blank">
+                <img src="assets/img/Tantrum_Zentrum_BW_Landscape_small.jpg" alt="Tantrum Zentrum Official Landscape Black And White Photo" class="w-full shadow-lg">
+            </a>
+        </div>
+    </div>
+</section>
+       
+        <!-- Biography --> 
+        <section id="biography" class="mb-12 text-left">
+            <h2 class="text-2xl font-semibold mb-4">Biography</h2>
+            <p class="mb-6">Tantrum Zentrum is a live band based in London and Birmingham, UK who&#39;s known for writing short and shambly no-wave songs and playing them with European precision and grandeur. Fans say it&rsquo;s as if Krautrock pioneers <strong>Neu!</strong> and <strong>Faust</strong> moved into a gothic apartment with no-wave experimentalists <strong>Sonic Youth</strong>, <strong>Glenn Branca</strong> and <strong>Theoretical Girls</strong> &ndash; <strong>they&rsquo;re simply unforgettable</strong>.</p>
+            <p class="mb-6">Since forming, Tantrum Zentrum have been creating memorable live performances. Full of energy, humour and excellent musicianship, the band&#39;s live shows get everyone dancing. Without any gimmicks, the four musicians effortlessly share their joy of playing live with their audience, always creating genuine connections and a sense of community.</p>
+            <p class="mb-6">Tantrum Zentrum have recently finished recording three songs with Steve Evans (producer for <strong>Siouxie Sioux</strong>, <strong>Goldfrapp</strong> and <strong>Robert Plant</strong>) that will be released as singles throughout the remainder of the year. To support these releases, the band will be playing a number of club shows and festivals in the UK, as well as another German tour in the next year.</p>
+            <p class="mb-6">Tantrum Zentrum was started by multi-instrumentalists Vaat Dafuq and Sabine de Rousseau as a post-punk Krautrock project. After a few line-up changes, Sabine and Vaat were joined by Val Schimmer on the bass guitar and Endzeit on the guitar. With this experienced group of musicians, Tantrum Zentrum grew into a powerful four-piece that fills any venue with dark but groovy, body moving sounds.</p>
+            <p class="mb-6">When it came to crafting the band&rsquo;s sound, Vaat and Sabine chose guitars with a sort of <strong>Velvet Underground</strong> slacker-jangle inspired by no-wave. Then to incorporate their love of Krautrock (influenced more by <strong>Faust</strong> and <strong>Can</strong> than <strong>Kraftwerk</strong>), they made their synths analogue and wobbly and they rounded everything out with simple hypnotic drums played with <strong>Devo</strong>-esque precision.</p>
+            <p class="mb-6">As for the lyrics, although Vaat usually sings in a few languages, the band&rsquo;s dark, energetic songs are performed in a way that you don&rsquo;t have to understand the words to appreciate them -- the melodies have a habit of sticking in your brain. Simply put, Tantrum Zentrum&rsquo;s music and their live shows are an experience you don&rsquo;t want to miss!</p>
+            <h2 class="text-2xl font-semibold mb-4 mt-4">Band Members</h2>
+            <p class="mb-6">Vaat Dafuq - Vocals, Drums, Electronics<br />
+            Sabine de Rousseau - Guitar, Synth, Vocals<br />
+            Valhalla Schimmer - Bass Guitar, Vocals<br />
+            Endzeit - Guitar, Vocals</p>
+        </section>
+
+        <!-- Quotes -->
+        <section id="quotes" class="mb-12 text-left">
+            <h2 class="text-2xl font-semibold mb-4">Quotes</h2>
+            <p class="mb-6">
+                &quot;This isn’t nostalgia: it’s nerve, noise… and necessary&quot; - <strong><a href="https://post-punk.com/london-post-punk-outfit-tantrum-zentrum-celebrates-the-resistance-with-lady-death-a-reimagining-of-woody-guthries-miss-pavlichenko/" target="_blank">Post-Punk.com</a></strong>
+            </p>
+            <p class="mb-6">&quot;Tantrum Zentrum elevates the traditional post-punk ethos with a relentless, infectious energy that&rsquo;s sure to leave audiences spellbound. [An] experience that transcends boundaries, appealing to both the connoisseurs of complexity and those who seek the allure of the familiar.&quot; - <strong><a href="https://awtp.club/tantrum-zentrum/" target="_blank">Alice&#39;s Wicked Tea Party Festival</a></strong></p>
+            <p class="mb-6">&quot;It&rsquo;s great when you come across a band who, at the same time, recalls certain artists you enjoy (past and present) while at the same time, sounding distinct enough that they couldn&rsquo;t be mistaken for any of them.&quot; - <strong><a href="https://spillmagazine.com/spill-video-premiere-tantrum-zentrum-dont-be-a-fascist/" target="_blank">Spill Magazine</a></strong></p>
+            <p class="mb-6">&quot;[The band] is fierce vocals-wise, dipping up and down, and having a hint of distortion on it too, but I think that&rsquo;s deliberate to sound like a rallying cry.&quot; - <strong>Del Osei-Owusu, <a href="https://freshonthenet.co.uk/2023/07/faves495/" target="_blank">Fresh On The Net Faves</a></strong></p>
+            <!--p class="mb-6">&quot;I have to say I&#39;m impressed by this take on a &quot;sacred&quot; Germain kunstlied (Der Leiermann), because you totally made it your own&quot;. - <strong>A. Schiffman, Prophecy Productions</strong></p> -->
+            <p class="mb-6">&quot;Energetic, inventive, and definitely nothing else like them right now&quot; - <strong>Neil March, Trust The Doc Media, ICMP</strong></p>
+        </section>
+
+        <!-- Achievements -->
+        <section id="achievements" class="mb-12 text-left">
+            <h2 class="text-2xl font-semibold mb-4">Achievements</h2>
+            <ul class="list-disc pl-6 space-y-4">
+                <li>Awarded two <strong>Arts Council of England</strong> grants to organise and promote a number of live shows in London and Brighton, UK.</li>
+                <li>Secured the production services of Steve Evans, one of the UK&#39;s most prominent Dolby Atmos producers.</li>
+                <li>Independently organised and performed live throughout England and Germany.</li>
+                <li>Received world-wide press and radio play for their latest single <strong>"Don&#39;t Be A Fascist"</strong>.</li>
+            </ul>
+        </section>
+
+        <!-- Downloads -->
+        <section id="downloads" class="mb-12 text-left">
+            <h2 class="text-2xl font-semibold mb-4">Downloads</h2>
+            <p>
+                <a href="https://drive.google.com/file/d/1qrLGowOGFlROIaWVrs6zgDi_XHctLTjo/view?usp=sharing" target="_blank" class="underline">Download the logo (colour, square)</a><br />
+                <a href="https://drive.google.com/file/d/1UHka6E-EkzWhqVYeKaC_-b4PcLtI__7Q/view?usp=sharing" target="_blank" class="underline">Download the logo (colour, landscape)</a><br />
+                <a href="https://drive.google.com/file/d/1CvhqWJ1HwBsI6kGmrl-7iOxSRkCQzG3O/view?usp=sharing" target="_blank" class="underline">Download the type (black and white, landscape)</a><br />
+                <a href="https://drive.google.com/file/d/1lMlqRTTSkQWKdB9ziYnNL7KELuS1VUAr/view?usp=sharing" target="_blank" class="underline">Download the Stage Plot and Input List</a>
+            </p>
+        </section>
+
+        <!-- Shows -->
+        <section id="shows" class="mb-12 text-left">
+            <h2 class="text-2xl font-semibold mb-4">Shows</h2>
+            <a href="https://www.songkick.com/artists/10152959" class="songkick-widget" data-theme="light" data-track-button="off" data-detect-style="on" data-locale="en" data-other-artists="on" data-share-button="on" data-country-filter="on" data-rsvp="off" data-request-show="on" data-past-events="off" data-past-events-offtour="off" data-remind-me="off" style="display: none;"></a><script src='//widget-app.songkick.com/injector/10152959'></script>
+            <p><a href="https://www.songkick.com/artists/10152959-tantrum-zentrum/gigography" target="_blank" class="underline">Click here for the list of past shows.</a></p>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-6 w-full">
+        <div class="container mx-auto flex flex-col md:flex-row items-center justify-between">
+            <img src="assets/img/FooterLogo.png" alt="Band Logo" class="w-1/2 h-auto mb-4 md:mb-0">
+            <div class="mt-4 md:mt-0 ml-5 flex items-start">
+                <ul class="flex flex-col items-start space-y-5 mr-20">
+                    <li><a href="mailto:tantrum.zentrum@gmail.com" class="text-white text-lg">email Tantrum Zentrum</a></li>
+                    <li><a href="https://www.instagram.com/tantrumzentrum" class="text-white text-lg">on Instagram</a></li>
+                    <li><a href="https://www.facebook.com/tantrumzentrum" class="text-white text-lg">on Facebook</a></li>
+                    <li><a href="https://bsky.app/profile/tantrumzentrum.bsky.social" class="text-white text-lg">on Blue Sky</a></li>
+                    <li><a href="https://tantrumzentrum.bandcamp.com/" class="text-white text-lg">on Bandcamp</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Electronic Press Kit for Tantrum Zentrum - experimental post-punk band from Bristol and Birmingham, UK. Press photos, bio, live videos, recordings and contact information." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://tantrumzentrum.com/epk/" />
+<title>Tantrum Zentrum | EPK - Electronic Press Kit</title>
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Tantrum Zentrum | EPK - Electronic Press Kit" />
+<meta property="og:description" content="Press kit for Tantrum Zentrum - experimental post-punk band from the UK. Bio, press photos, videos and contact info." />
+<meta property="og:url" content="https://tantrumzentrum.com/epk/" />
+<meta property="og:site_name" content="Tantrum Zentrum" />
+<meta property="og:image" content="https://tantrumzentrum.com/epk/images/Tantrum_Zentrum_Hero_Image.webp" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Tantrum Zentrum | EPK - Electronic Press Kit" />
+<meta name="twitter:description" content="Press kit for Tantrum Zentrum - experimental post-punk band from the UK. Bio, press photos, videos and contact info." />
+<meta name="twitter:image" content="https://tantrumzentrum.com/epk/images/Tantrum_Zentrum_Hero_Image.webp" />
+
+<link rel="preconnect" href="https://w.soundcloud.com" />
+<link rel="preconnect" href="https://www.youtube.com" />
+<link rel="preconnect" href="https://widget-app.songkick.com" />
+
+<style>
+/* ------------------------------------- */
+/*   VARIABLES (BAUHAUS BRUTALIST PALETTE) */
+/* ------------------------------------- */
+
+:root {
+    --bg: #ffffff;
+    --fg: #000000;
+    --accent: #bf1522;
+    --font: Helvetica, Arial, sans-serif;
+}
+
+/* ------------------------------------- */
+/*   BASE STYLE                          */
+/* ------------------------------------- */
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font);
+    line-height: 1.4;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* ------------------------------------- */
+/*   GRID + STRUCTURE                    */
+/* ------------------------------------- */
+
+.container {
+    width: 90%;
+    margin: auto;
+    /*border-top: 2px solid var(--fg);*/
+    padding: 3rem 0;
+}
+
+.section {
+    /*margin-bottom: 5rem;*/
+    border-bottom: 2px solid var(--fg);
+    padding-bottom: 3rem;
+}
+
+/* ------------------------------------- */
+/*   TYPOGRAPHY                          */
+/* ------------------------------------- */
+
+h1, h2, h3 {
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+    margin: 0 0 .7rem 0;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 8vw, 6rem);
+    border-bottom: 4px solid var(--fg);
+    display: inline-block;
+    padding-bottom: .3rem;
+}
+
+h2 {
+    font-size: 2rem;
+    border-left: 10px solid var(--accent);
+    padding-left: 1rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin-top: 2rem;
+}
+
+p, li {
+    font-size: 1rem;
+    margin-bottom: .8rem;
+}
+
+ul {
+    padding-left: 1.5rem;
+}
+
+a, a.hover { color: black;}
+
+/* ------------------------------------- */
+/*   BUTTONS                             */
+/* ------------------------------------- */
+
+.btn {
+    padding: .9rem 1.4rem;
+    border: 2px solid var(--fg);
+    text-decoration: none;
+    color: var(--fg);
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline-block;
+    transition: .15s;
+}
+
+.btn:hover {
+    background: var(--accent);
+    color: var(--bg);
+    border-color: var(--accent);
+    cursor: pointer;
+}
+
+.cta-buttons {
+    margin-top: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+/* ------------------------------------- */
+/*   MEDIA + IMAGES                      */
+/* ------------------------------------- */
+
+img, iframe {
+    width: 100%;
+    border: 2px solid var(--fg);
+    border-radius: 0;
+    object-fit: cover;
+}
+
+/* ------------------------------------- */
+/*   GRID LAYOUT UTILITIES               */
+/* ------------------------------------- */
+
+.grid {
+    display: grid;
+    gap: 2rem;
+}
+
+@media(min-width: 800px){
+    .grid-2 { grid-template-columns: repeat(2,1fr); }
+    .grid-3 { grid-template-columns: repeat(3,1fr); }
+}
+
+/* ------------------------------------- */
+/*   SPECIAL ELEMENTS                    */
+/* ------------------------------------- */
+
+.press-quote {
+    font-style: italic;
+    border-left: 6px solid var(--accent);
+    padding-left: 1rem;
+    margin-bottom: 2rem;
+}
+
+/* ------------------------------------- */
+/*   CENTER ALIGNMENT                    */
+/* ------------------------------------- */
+
+.center {
+    text-align: center;
+}
+
+/* ------------------------------------- */
+/*   FOOTER                              */
+/* ------------------------------------- */
+
+footer {
+    text-align: center;
+    padding: 2rem 0;
+    /*border-top: 2px solid var(--fg);*/
+    font-size: .9rem;
+}
+
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%; /* 16:9 ratio */
+    margin-bottom: 2rem; /* space between videos */
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 2px solid var(--fg);
+    border-radius: 0;
+}
+
+/* Remove borders and outlines from social icon links */
+.social-links a {
+    border: none;       /* remove any border */
+    outline: none;      /* remove focus outline */
+    display: inline-block;
+}
+
+.social-links a img {
+    display: block;     /* remove inline spacing issues */
+    border: none;       /* remove any image border */
+    outline: none;      /* just in case */
+    width: 24px;
+    height: 24px;
+    transition: filter 0.2s;
+}
+
+/* Hover effect for accent color */
+.social-links a:hover img {
+    filter: invert(25%) sepia(100%) saturate(600%) hue-rotate(345deg);
+}
+
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicGroup",
+  "name": "Tantrum Zentrum",
+  "description": "British/Canadian experimental post-punk band based between Bristol and Birmingham, UK",
+  "url": "https://tantrumzentrum.com/",
+  "image": "https://tantrumzentrum.com/epk/images/Tantrum_Zentrum_Hero_Image.webp",
+  "genre": ["Experimental Rock", "Post-Punk", "Krautrock", "No Wave"],
+  "locationCreated": {
+    "@type": "Place",
+    "name": "Bristol and Birmingham, United Kingdom"
+  },
+  "member": [
+    {
+      "@type": "Person",
+      "name": "Vaat Dafuq",
+      "roleName": "vocals, drums, electronics"
+    },
+    {
+      "@type": "Person",
+      "name": "Sabine de Rousseau",
+      "roleName": "guitar, vocals, synth"
+    },
+    {
+      "@type": "Person",
+      "name": "Valhalla Schimmer",
+      "roleName": "bass, vocals"
+    },
+    {
+      "@type": "Person",
+      "name": "Endzeit",
+      "roleName": "guitar"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/TantrumZentrum",
+    "https://www.instagram.com/tantrumzentrum",
+    "https://bsky.app/profile/tantrumzentrum.bsky.social",
+    "https://tantrumzentrum.bandcamp.com",
+    "https://www.songkick.com/artists/10152959"
+  ],
+  "email": "band@tantrumzentrum.com"
+}
+</script>
+
+</head>
+
+<body>
+
+<main>
+
+<!-- ===================== HERO ===================== -->
+<section class="section center">
+    <img src="images/Tantrum_Zentrum_Hero_Image.webp" alt="Tantrum Zentrum experimental post-punk band group photo" style="margin-bottom:2rem;">
+    <h1>Tantrum Zentrum</h1>
+    <p><strong>Tantrum Zentrum work through tension, repetition and momentum, resisting nostalgia and polite forms.</strong></p>
+    <div class="cta-buttons">
+        <a href="#video" class="btn">Watch Live</a>
+        <a href="#listen" class="btn">Listen</a>
+        <a href="mailto:band@tantrumzentrum.com" class="btn">Contact</a>
+    </div>
+</section>
+
+<!-- ===================== MEDIA ===================== -->
+<section id="video" class="container section">
+    <h2>Watch Live</h2>
+    <div class="video-wrapper">
+        <iframe src="https://www.youtube.com/embed/HUMoU36uqRA?si=j49n4XrNifK6CvqZ" title="Tantrum Zentrum - Live performance" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+    </div>
+
+    <h3 id="listen">Selected recordings from the cassette-only live EP (50 copies)</h3>
+    <iframe width="100%" height="350" scrolling="no" frameborder="no" allow="autoplay" loading="lazy" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A2230012061&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/tantrumzentrum" title="Tantrum Zentrum" target="_blank" rel="noopener noreferrer" style="color: #cccccc; text-decoration: none;">Tantrum Zentrum</a> · <a href="https://soundcloud.com/tantrumzentrum/sets/continental-cuts" title="Continental Cuts" target="_blank" rel="noopener noreferrer" style="color: #cccccc; text-decoration: none;">Continental Cuts</a></div>
+</section>
+
+<!-- ===================== SNAPSHOT ===================== -->
+<section class="container section">
+    <h2>Information</h2>
+    <p>Bristol & Birmingham, UK</p>
+    <p>UK &amp; EU live activity since 2022</p>
+    <p>Cassette-only live release (50 copies)</p>
+    <p>Currently seeking label partnership for expanded release</p>
+</section>
+
+<!-- ===================== BIOS ===================== -->
+<section class="container section">
+    <h2>Bio</h2>
+    <p>Tantrum Zentrum are a British/Canadian band based between Bristol and Birmingham, combining rhythmic precision, abrasive guitars and analogue synth textures into tense, repetitive music built on momentum and controlled force.</p>
+
+<p>Drawing from no-wave, krautrock and post-punk without leaning on nostalgia, the band focus on concise structures, physical momentum and controlled friction rather than atmosphere alone.</p>
+
+<p>A performance-focused live band, Tantrum Zentrum deliver fast, tightly constructed sets shaped by confrontation, clarity and rhythmic force, with recent UK and European shows supported by a cassette-only live EP and recordings produced by Steve Evans.
+    </p>
+</section>
+
+<!-- ===================== PRESS ===================== -->
+<section class="container section">
+    <h2>Press</h2>
+    <div class="press-quote">“This isn't nostalgia: it's nerve, noise… and necessary” — Post-Punk.com</div>
+</section>
+
+<!-- ===================== PHOTOS ===================== -->
+<section id="presskit" class="container section">
+    <h2>Press Photos</h2>
+    <div class="press-quote">Click on image to download high resolution version from Google Drive</div>
+    <div class="grid grid-3">
+        <a href="https://drive.google.com/file/d/1wXaCtSKsOYCL-Kv_xZNNhFAtIIjzeKiB/view?usp=share_link" target="_blank" rel="noopener noreferrer">
+            <img src="images/Tantrum_Zentrum_Colour_Landscape_small.webp" alt="Tantrum Zentrum band press photo - colour landscape">
+        </a>
+        <a href="https://drive.google.com/file/d/1I-ximTx3wxKYoBntEEciuVlgcAT5s6r7/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+            <img src="images/Tantrum_Zentrum_Portrait_Colour_small.webp" alt="Tantrum Zentrum band press photo - colour portrait">
+        </a>
+        <a href="https://photos.app.goo.gl/CBVPnPDxHYx7LhNE8" target="_blank" rel="noopener noreferrer">
+            <img src="images/Tantrum_Zentrum_Live.webp" alt="Tantrum Zentrum performing live on stage">
+        </a>
+    </div>
+</section>
+
+<!-- ===================== LIVE DETAILS ===================== -->
+<section class="container section">
+    <h2>Live Dates</h2>
+    <p><strong>Set Length:</strong> 30 - 60 min</p>
+    <p><strong>Tech Rider:</strong> <a href="images/Tantrumzentrum Stage Plot and Input List.pdf" target="_blank" rel="noopener noreferrer">Download PDF</a></p>
+    <a href="https://www.songkick.com/artists/10152959" class="songkick-widget" data-theme="light" data-track-button="off" data-detect-style="on" data-locale="en" data-other-artists="on" data-share-button="on" data-country-filter="on" data-rsvp="off" data-request-show="on" data-past-events="off" data-past-events-offtour="off" data-remind-me="off" style="display: none;"></a><script src='https://widget-app.songkick.com/injector/10152959'></script>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="container section">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:band@tantrumzentrum.com">band@tantrumzentrum.com</a></p>
+    <p>Website: <a href="https://tantrumzentrum.com" target="_blank" rel="noopener noreferrer">tantrumzentrum.com</a></p>
+</section>
+
+</main>
+
+<footer class="center">
+  <p>© Tantrum Zentrum</p>
+  <div class="social-links" style="margin-top:1rem; display:flex; justify-content:center; gap:1.5rem;">
+    <a href="https://www.facebook.com/TantrumZentrum" target="_blank" rel="me noopener noreferrer" aria-label="Facebook">
+      <img src="images/icons/facebook.svg" class="img-no-border" alt="Facebook" width="24" height="24">
+    </a>
+    <a href="https://www.instagram.com/tantrumzentrum" target="_blank" rel="me noopener noreferrer" aria-label="Instagram">
+      <img src="images/icons/instagram.svg" class="img-no-border" alt="Instagram" width="24" height="24">
+    </a>
+    <a href="https://bsky.app/profile/tantrumzentrum.bsky.social" target="_blank" rel="me noopener noreferrer" aria-label="Bluesky">
+      <img src="images/icons/bluesky.svg" class="img-no-border" alt="Bluesky" width="24" height="24">
+    </a>
+    <a href="https://tantrumzentrum.bandcamp.com" target="_blank" rel="me noopener noreferrer" aria-label="Bandcamp">
+      <img src="images/icons/bandcamp.svg" class="img-no-border" alt="Bandcamp" width="24" height="24">
+    </a>
+  </div>
+</footer>
+
+
+</body>
+</html>
